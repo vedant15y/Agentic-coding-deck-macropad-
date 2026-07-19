@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.backup-*
+*.display-backup-*
+*.ptt-backup-*
+*.static-display-backup-*
