@@ -2,7 +2,7 @@
 
 A KMK-powered firmware project for turning a ScottoCMD-style open-source keyboard into an agentic coding control deck.
 
-The deck is designed for Codex, Cursor, VS Code, terminal workflows, voice push-to-talk, and common Git/review tasks. It uses layers, macros, and a small OLED display so the keyboard behaves like a purpose-built coding agent command surface.
+The deck is based on scotto_CMD by Joe Scotto, designed for Codex, Cursor, VS Code, terminal workflows, voice push-to-talk, and common Git/review tasks. It uses layers, macros, and a small OLED display so the keyboard behaves like a purpose-built coding agent command surface.
 
 ## Product Requirements Document
 
